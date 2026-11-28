@@ -1,6 +1,6 @@
 # SwiftAssist AI — Operations Concierge
 
-> **Approval-first, enterprise agentic IT Operations platform for enterprise teams**  
+> **Approval-first, agentic IT Operations platform for enterprise teams**
 > Built by the AI Operations Concierge Team
 
 ---
