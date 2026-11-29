@@ -164,7 +164,7 @@ See `backend/.env.example` for the full reference.
 | `/v1/threads/{id}/runs/wait` | POST | Run graph (or resume from interrupt) |
 | `/v1/threads/{id}/state` | GET | Inspect current graph state |
 | `/v1/threads/{id}/history` | GET | Full checkpoint history |
-| `/api/settings` | GET / PUT | Load / save runtime settings |
+| `/api/settings` | GET / PUT | Read or update runtime settings |
 | `/healthz` | GET | Health check |
 
 ---
